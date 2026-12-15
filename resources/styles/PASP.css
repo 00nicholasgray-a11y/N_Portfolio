@@ -1,0 +1,138 @@
+h1 {
+  color: #341075;
+  font-size: 100px;
+  font-family: "Tangerine", sans-serif, serif;
+  text-align: center;
+  text-shadow: 0px 4px 4px #341075;
+  transition: font-size 0.2s ease;
+  line-height: 1.35;
+  text-decoration: underline 3px;
+}
+h3 {
+  margin: 5px;
+  font-size: 90px;
+  font-family: "Tangerine", sans-serif, serif;
+  text-align: center;
+  text-shadow: 0px 4px 4px #fff;
+  transition: font-size 0.2s ease;
+}
+.pixel-box {
+  width: 120px;
+  height: 120px;
+  background-color: #00ffcc;
+  animation: pulseandspin 1s linear infinite; 
+  margin: 20% 47%;
+  transition: width 0.2s ease, height 0.2s ease;
+}
+@keyframes pulseandspin {
+  0% {
+    transform: rotate(0deg) scale(1); 
+    box-shadow: 0 0 0px blue;
+  }
+  25% {
+    transform: rotate(90deg) scale(1.75);
+    box-shadow: 0 0 30px blue; 
+  }
+  50% {
+    transform: rotate(180deg) scale(1.35); 
+    box-shadow: 0 0 5px blue; 
+  }
+  75% {
+    transform: rotate(270deg) scale(1.75); 
+    box-shadow: 0 0 30px blue; 
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+    box-shadow: 0 0 0px blue; 
+}
+}
+@media (min-width: 320px) {
+  h1{
+    font-size: 20px;
+  }
+  h3, #contact{
+    font-size: 20px;
+  }
+  p{
+    font-size: 10px;
+  }
+  .pixel-box {
+    width: 30px;
+    height: 30px;
+  }
+}
+@media (min-width: 375px) {
+  h1{
+    font-size: 35px;
+  }
+  h3, #contact{
+    font-size: 35px;
+  }
+  p{
+    font-size: 18px;
+  }
+  .pixel-box {
+    width: 60px;
+    height: 60px;
+  }
+}
+@media (min-width: 425px) {
+  h1{
+    font-size: 50px;
+  }
+   h3, #contact{
+    font-size: 50px;
+  }
+  p{
+    font-size: 25px;
+  }
+  .pixel-box {
+    width: 80px;
+    height: 80px;
+  }
+}
+@media (min-width: 610px) {
+  h1{
+    font-size: 60px;
+  }
+  h3, #contact{
+    font-size: 60px;
+  }
+  p{
+    font-size: 25px;
+  }
+  .pixel-box {
+    width: 100px;
+    height: 100px;
+  }
+}
+@media (min-width: 768px) {
+  h1{
+    font-size: 70px;
+  }
+  h3, #contact{
+    font-size: 70px;
+  }
+  p{
+    font-size: 25px;
+  }
+  .pixel-box {
+    width: 120px;
+    height: 120px;
+  }
+}
+@media (min-width: 1024px) {
+  h1{
+    font-size: 90px;
+  }
+  h3, #contact{
+    font-size: 95px;
+  }
+  p{
+    font-size: 30px;
+  }
+  .pixel-box {
+    width: 150px;
+    height: 150px;
+  }
+}
